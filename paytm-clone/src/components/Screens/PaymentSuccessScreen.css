@@ -1,0 +1,108 @@
+/* src/components/Screens/PaymentSuccessScreen.css */
+
+.success-screen {
+    background-color: #f0f2f5;
+    min-height: 100vh;
+    padding: 20px 15px 70px 15px;
+    text-align: center;
+}
+
+.success-card {
+    padding: 30px 20px;
+    margin: 0;
+}
+
+.success-header {
+    margin-bottom: 25px;
+    border-bottom: 1px dashed #eee;
+    padding-bottom: 20px;
+}
+
+.success-icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 10px;
+    color: #4caf50;
+}
+
+.amount-paid {
+    font-size: 30px;
+    font-weight: bold;
+    color: #013b78;
+    margin: 10px 0 0 0;
+}
+
+.recipient-info {
+    text-align: left;
+    margin-bottom: 25px;
+    padding-top: 10px;
+}
+
+.recipient-info p {
+    font-size: 13px;
+    color: #777;
+    margin: 0;
+}
+
+.recipient-info h3 {
+    font-size: 16px;
+    margin: 5px 0 0 0;
+    font-weight: 600;
+    color: #333;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    text-align: left;
+}
+
+.detail-label {
+    font-size: 11px;
+    color: #999;
+    margin: 0;
+}
+
+.detail-value {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 2px 0 0 0;
+    color: #333;
+}
+
+.success-actions {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-primary {
+    background: #00baf2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-secondary {
+    background: #fff;
+    color: #00baf2;
+    border: 1px solid #00baf2;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ad-section-small {
+    background: #fff3cd;
+    border: 1px solid #ffeeba;
+    color: #856404;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 12px;
+}

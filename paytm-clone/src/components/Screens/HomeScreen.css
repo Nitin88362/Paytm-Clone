@@ -1,0 +1,180 @@
+/* src/components/Screens/HomeScreen.css */
+
+.home-screen {
+    background-color: #f0f2f5;
+    padding-bottom: 10px;
+}
+
+/* Header Styling (Dark Blue Area) */
+.home-header {
+    background: linear-gradient(180deg, #013b78, #012b55);
+    color: white;
+    padding: 20px 15px 100px 15px; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: -80px; 
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.user-location {
+    font-size: 14px;
+    font-weight: 500;
+}
+.user-location small {
+    font-weight: 300;
+}
+
+.header-icons {
+    font-size: 20px;
+}
+
+/* Bill Reminder Info */
+.bill-reminder-info {
+    font-size: 14px;
+}
+
+.credit-icon {
+    color: #ff5722;
+    margin-right: 5px;
+}
+
+.due-text {
+    font-weight: 600;
+    color: #333;
+}
+
+
+/* Money Transfer Grid */
+.money-transfer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px 5px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.transfer-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 500;
+    color: #555;
+}
+.transfer-icon {
+    font-size: 28px;
+    margin-bottom: 5px;
+    color: #013b78; 
+    background: #f0f8ff; 
+    padding: 8px;
+    border-radius: 10px;
+}
+
+
+/* Action Grid Styling (Used by ActionGrid.js) */
+.action-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 15px 5px;
+    text-align: center;
+}
+
+.action-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.action-icon {
+    font-size: 28px;
+    margin-bottom: 5px;
+    color: #013b78; 
+    background: #f0f8ff; 
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.action-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #555;
+}
+
+/* 💡 Ad Banner Styling */
+.ad-banner {
+    background: linear-gradient(135deg, #ff8c00, #ff5722);
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 15px;
+    box-shadow: 0 4px 10px rgba(255, 140, 0, 0.4);
+}
+
+.ad-title {
+    font-size: 16px;
+    margin: 0 0 5px 0;
+}
+
+.ad-text {
+    font-size: 13px;
+    margin: 0;
+    font-weight: 300;
+}
+
+/* 💡 Balance Modal Styling */
+.balance-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.balance-modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 350px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    position: relative;
+    text-align: center;
+}
+
+.modal-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #999;
+}
+
+.modal-balance {
+    font-size: 36px;
+    font-weight: bold;
+    color: #013b78;
+    margin: 10px 0 20px 0;
+}
+
+.modal-bank-info {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    text-align: left;
+    font-size: 12px;
+    color: #555;
+}

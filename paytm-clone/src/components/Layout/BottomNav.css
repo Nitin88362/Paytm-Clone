@@ -1,0 +1,64 @@
+/* src/components/Layout/BottomNav.css */
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 60px;
+  background: white;
+  border-top: 1px solid #eee;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  max-width: 420px;
+  z-index: 1000;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  padding: 5px;
+  color: #777;
+  transition: color 0.3s;
+  flex: 1;
+}
+
+.nav-item.active {
+  color: #013b78; /* Dark Blue Active Color */
+}
+
+.nav-icon {
+  font-size: 24px;
+}
+
+.nav-label {
+  font-size: 10px;
+  margin-top: 2px;
+  font-weight: 500;
+}
+
+.nav-item-special {
+    position: relative;
+    top: -15px; 
+}
+
+.scan-icon-wrapper {
+    background: white;
+    border-radius: 50%;
+    padding: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.scan-icon-bg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background: #013b78; 
+    border-radius: 50%;
+    color: white;
+    font-size: 28px;
+}

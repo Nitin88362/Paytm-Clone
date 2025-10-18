@@ -1,0 +1,47 @@
+/* src/App.css */
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.App-mobile-wrapper {
+  /* Mimicking a mobile screen */
+  width: 100%;
+  max-width: 420px; 
+  height: 100vh;
+  max-height: 850px;
+  background: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.content-area {
+  flex-grow: 1;
+  overflow-y: auto; 
+  padding-bottom: 70px; /* Space for bottom nav */
+}
+
+/* --- Basic Card Style (Reusable) --- */
+.app-card {
+    background: white;
+    margin: 0 15px 15px 15px; 
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 15px;
+}

@@ -1,0 +1,104 @@
+/* src/components/Screens/ScanScreen.css */
+
+.scan-screen {
+    background-color: #000; /* FIX: Black background for camera feel */
+    min-height: 100vh;
+    padding-bottom: 70px;
+    padding-top: 0; 
+}
+
+/* Scan Header Bar Styling */
+.scan-header-bar {
+    background: #000; 
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky; 
+    top: 0;
+    width: 100%;
+    max-width: 420px;
+    z-index: 100;
+}
+
+.scan-title-text {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.back-btn, .settings-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* QR Code Box */
+.qr-box {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0 20px 0; 
+}
+
+.qr-frame {
+    width: 280px; 
+    height: 280px;
+    border: 3px solid #ff8c00; /* Orange border for focus */
+    border-radius: 5px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: rgba(0, 0, 0, 0.4); 
+    cursor: pointer; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+/* Scanner Line Styling */
+.scanner-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #00baf2; 
+    box-shadow: 0 0 10px rgba(0, 186, 242, 0.8);
+    animation: scan-move 3s infinite alternate ease-in-out; 
+}
+
+/* Keyframes for the Animation */
+@keyframes scan-move {
+    0% {
+        top: 0%;
+    }
+    100% {
+        top: 98%;
+    }
+}
+
+/* Money Transfer/Bill sections (which use app-card) will sit on the black background */
+.app-card {
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+
+.money-transfer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+.transfer-item {
+    font-size: 11px;
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+}
